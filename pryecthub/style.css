@@ -1,0 +1,82 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif
+}
+
+/* HEROE */
+.heroe {
+    background: black;
+    color: white;
+    text-align: center; 
+    padding: 100px 20px;
+}
+
+.heroe h1 {
+    font-size: 80px;
+}
+
+.heroe p {
+    font-size: 40px
+}
+
+.heroe button {
+    padding: 15px 30px;
+    margin-top: 20px;
+    background: #750000;
+    border: none;
+    font-size: 16px;
+}
+
+/* BENEFICIOS */
+.benefits {
+    background: black;
+    color: white;
+    padding: 50px;
+    text-align: center;
+}
+
+.benefits h2 {
+    font-size: 70px
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    font-size: 30px
+}
+
+.card {
+    background: #ffffff;
+    padding: 20px
+    width: 150px
+}
+
+/* ABOUT */
+.about {
+    background: black;
+    color: white;
+    padding: 50px;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 70px;
+}
+
+.about p {
+    font-size: 25px;
+}
+
+/* CONTACTO */
+.contact {
+    background: black;
+    color: white;
+    padding: 50px;
+    text-align: center;
+}
+
+.contact h2 {
+    color: #750000;
+    font-size: 75px;
+}
